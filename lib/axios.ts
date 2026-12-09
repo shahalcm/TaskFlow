@@ -80,7 +80,7 @@ export function normalizeApiError(error: unknown): ApiError {
 
 export const apiClient: AxiosInstance = axios.create({
   baseURL: API_BASE_URL,
-  timeout: 15000,
+  timeout: 45000,
   withCredentials: true,
   headers: {
     "Content-Type": "application/json",
